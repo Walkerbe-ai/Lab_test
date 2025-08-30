@@ -1,0 +1,27 @@
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.exe
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.deps.json
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.runtimeconfig.json
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.runtimeconfig.dev.json
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.dll
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.AssemblyInfoInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.AssemblyInfo.cs
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.csproj.CoreCompileInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.dll
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.pdb
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.genruntimeconfig.cache
+D:\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.exe
+D:\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.deps.json
+D:\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.runtimeconfig.json
+D:\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.runtimeconfig.dev.json
+D:\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.dll
+D:\1 зад сишарп\1 зад сишарп(1)\bin\Debug\netcoreapp3.1\Testirovanie.pdb
+D:\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.GeneratedMSBuildEditorConfig.editorconfig
+D:\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.AssemblyInfoInputs.cache
+D:\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.AssemblyInfo.cs
+D:\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.csproj.CoreCompileInputs.cache
+D:\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.dll
+D:\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.pdb
+D:\1 зад сишарп\1 зад сишарп(1)\obj\Debug\netcoreapp3.1\Testirovanie.genruntimeconfig.cache

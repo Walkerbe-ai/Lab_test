@@ -1,0 +1,6 @@
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\TestProject1\bin\Debug\netcoreapp3.1\CoverletSourceRootsMapping
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\TestProject1\obj\Debug\netcoreapp3.1\TestProject1.csproj.AssemblyReference.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\TestProject1\obj\Debug\netcoreapp3.1\TestProject1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\TestProject1\obj\Debug\netcoreapp3.1\TestProject1.AssemblyInfoInputs.cache
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\TestProject1\obj\Debug\netcoreapp3.1\TestProject1.AssemblyInfo.cs
+C:\Users\79991\OneDrive\Рабочий стол\Akimichi\Задачи\1 зад сишарп\TestProject1\obj\Debug\netcoreapp3.1\TestProject1.csproj.CoreCompileInputs.cache

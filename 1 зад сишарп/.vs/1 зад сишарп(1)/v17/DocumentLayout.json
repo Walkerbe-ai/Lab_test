@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B135DF00-CD2E-4FB2-997B-97DBCB486074}|TestirovanieTests\\TestirovanieTests.csproj|d:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\testirovanietests\\authenticationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B135DF00-CD2E-4FB2-997B-97DBCB486074}|TestirovanieTests\\TestirovanieTests.csproj|solutionrelative:testirovanietests\\authenticationtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B135DF00-CD2E-4FB2-997B-97DBCB486074}|TestirovanieTests\\TestirovanieTests.csproj|d:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\testirovanietests\\testirovanietests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B135DF00-CD2E-4FB2-997B-97DBCB486074}|TestirovanieTests\\TestirovanieTests.csproj|solutionrelative:testirovanietests\\testirovanietests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F7AF9AB-55FF-4765-9748-45343040751B}|1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\Testirovanie.csproj|d:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F7AF9AB-55FF-4765-9748-45343040751B}|1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\Testirovanie.csproj|solutionrelative:1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenticationTests.cs",
+              "DocumentMoniker": "D:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\TestirovanieTests\\AuthenticationTests.cs",
+              "RelativeDocumentMoniker": "TestirovanieTests\\AuthenticationTests.cs",
+              "ToolTip": "D:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\TestirovanieTests\\AuthenticationTests.cs",
+              "RelativeToolTip": "TestirovanieTests\\AuthenticationTests.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:13:51.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestirovanieTests",
+              "DocumentMoniker": "D:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\TestirovanieTests\\TestirovanieTests.csproj",
+              "RelativeDocumentMoniker": "TestirovanieTests\\TestirovanieTests.csproj",
+              "ToolTip": "D:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\TestirovanieTests\\TestirovanieTests.csproj",
+              "RelativeToolTip": "TestirovanieTests\\TestirovanieTests.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T15:13:50.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\Program.cs",
+              "RelativeDocumentMoniker": "1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\Program.cs",
+              "ToolTip": "D:\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F\\1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\Program.cs",
+              "RelativeToolTip": "1 \u0437\u0430\u0434 \u0441\u0438\u0448\u0430\u0440\u043F(1)\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T15:13:44.768Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

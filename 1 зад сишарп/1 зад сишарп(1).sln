@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31702.278
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Testirovanie", "1 зад сишарп(1)\Testirovanie.csproj", "{7F7AF9AB-55FF-4765-9748-45343040751B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestirovanieTests", "TestirovanieTests\TestirovanieTests.csproj", "{B135DF00-CD2E-4FB2-997B-97DBCB486074}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F7AF9AB-55FF-4765-9748-45343040751B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F7AF9AB-55FF-4765-9748-45343040751B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F7AF9AB-55FF-4765-9748-45343040751B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F7AF9AB-55FF-4765-9748-45343040751B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B135DF00-CD2E-4FB2-997B-97DBCB486074}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B135DF00-CD2E-4FB2-997B-97DBCB486074}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B135DF00-CD2E-4FB2-997B-97DBCB486074}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B135DF00-CD2E-4FB2-997B-97DBCB486074}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DD0443E8-00AC-4D12-9311-D1199047ED82}
+	EndGlobalSection
+EndGlobal
